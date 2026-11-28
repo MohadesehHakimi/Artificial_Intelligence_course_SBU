@@ -64,8 +64,7 @@ The framework supports multiple board sizes, human and AI players, agent loading
 
 ```text
 Artificial_Intelligence_course_SBU/
-├── docs/
-│   └── images/
+├── images/
 ├── student-work/
 │   ├── hand-of-the-king/
 │   │   ├── phase-1-minimax/
