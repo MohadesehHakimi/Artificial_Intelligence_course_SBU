@@ -1,0 +1,4 @@
+moviepy
+networkx
+numpy
+pygame
